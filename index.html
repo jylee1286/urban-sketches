@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Sketches — Stories from the City</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="/" class="logo">Urban<br>Sketches</a>
+            </div>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Stories</a>
+                <a href="#" class="nav-link">About</a>
+                <a href="#" class="nav-link">Subscribe</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-eyebrow">A journal of urban life</div>
+            <h1 class="hero-title">Stories, sketches, and observations from the streets</h1>
+            <p class="hero-subtitle">Exploring the beauty, chaos, and humanity of city living through words and images.</p>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <div class="categories">
+        <button class="category-pill active" data-category="all">All Stories</button>
+        <button class="category-pill" data-category="architecture">Architecture</button>
+        <button class="category-pill" data-category="people">People</button>
+        <button class="category-pill" data-category="culture">Culture</button>
+        <button class="category-pill" data-category="food">Food & Drink</button>
+        <button class="category-pill" data-category="photography">Photography</button>
+    </div>
+
+    <!-- Featured Bento Grid -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">Featured</h2>
+            <div class="bento-grid">
+                <article class="bento-card large" style="grid-area: main;">
+                    <div class="card-image" style="background: linear-gradient(135deg, #5C3A51 0%, #8B6878 100%);"></div>
+                    <div class="card-content">
+                        <span class="card-category">Architecture</span>
+                        <h3 class="card-title">The Hidden Rooftops of Brooklyn</h3>
+                        <p class="card-excerpt">Discovering secret gardens and forgotten spaces twenty stories above the streets.</p>
+                        <div class="card-meta">
+                            <span class="author">Elena Rodriguez</span>
+                            <span class="date">Feb 3, 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="bento-card">
+                    <div class="card-image" style="background: linear-gradient(135deg, #C4905A 0%, #D4A574 100%);"></div>
+                    <div class="card-content">
+                        <span class="card-category">People</span>
+                        <h3 class="card-title">Night Shift Stories</h3>
+                        <p class="card-excerpt">The lives that keep the city running while we sleep.</p>
+                        <div class="card-meta">
+                            <span class="author">Marcus Chen</span>
+                            <span class="date">Feb 1, 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="bento-card">
+                    <div class="card-image" style="background: linear-gradient(135deg, #4A7C7E 0%, #6B9B9D 100%);"></div>
+                    <div class="card-content">
+                        <span class="card-category">Culture</span>
+                        <h3 class="card-title">Underground Art Spaces</h3>
+                        <p class="card-excerpt">Where the city's creative energy thrives beneath the surface.</p>
+                        <div class="card-meta">
+                            <span class="author">Sarah Kim</span>
+                            <span class="date">Jan 29, 2026</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Stories -->
+    <section class="stories">
+        <div class="container">
+            <h2 class="section-title">Latest Stories</h2>
+            <div class="stories-grid" id="storiesGrid">
+                <!-- Stories will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="about-title">About Urban Sketches</h2>
+                <p class="about-text">We document the beauty, complexity, and humanity of urban life. Through stories, photography, and sketches, we explore what makes cities vibrant, challenging, and endlessly fascinating.</p>
+                <div class="authors">
+                    <div class="author-card">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #5C3A51 0%, #8B6878 100%);"></div>
+                        <div class="author-info">
+                            <h3 class="author-name">Elena Rodriguez</h3>
+                            <p class="author-bio">Architect and urban explorer based in Brooklyn.</p>
+                        </div>
+                    </div>
+                    <div class="author-card">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #C4905A 0%, #D4A574 100%);"></div>
+                        <div class="author-info">
+                            <h3 class="author-name">Marcus Chen</h3>
+                            <p class="author-bio">Photographer documenting late-night city life.</p>
+                        </div>
+                    </div>
+                    <div class="author-card">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #4A7C7E 0%, #6B9B9D 100%);"></div>
+                        <div class="author-info">
+                            <h3 class="author-name">Sarah Kim</h3>
+                            <p class="author-bio">Writer and cultural critic exploring urban art scenes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Get stories in your inbox</h2>
+                <p class="newsletter-subtitle">Weekly dispatches from the city. No spam, just stories.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-button">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">Urban Sketches</div>
+                    <p>Stories from the city</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Explore</h4>
+                        <a href="#">All Stories</a>
+                        <a href="#">Archives</a>
+                        <a href="#">Contributors</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">RSS Feed</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>About</h4>
+                        <a href="#">Our Story</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Subscribe</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Urban Sketches. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
